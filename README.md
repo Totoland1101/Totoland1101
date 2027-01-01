@@ -9,9 +9,9 @@ Hi, I'm Night. I build web and mobile apps, from the screen people use to the AP
 | Project | What it does | Built with |
 |---|---|---|
 | **HRIS** (private) | HR system: attendance with face check, leave, schedules, payroll and LINE notifications. My final-year computer science project | Next.js, Express, PostgreSQL, Redis |
-| **Car Management**<br>[web](https://github.com/Totoland1101/haupcar-car-management-test-front-end) · [API](https://github.com/Totoland1101/haupcar-car-management-test-back-end) | Company car records with roles, sign-up approval, photos and Thai plate checks. A take-home test, with 107 integration tests on the API | Next.js, TypeScript, Express, PostgreSQL |
-| [**User Management API**](https://github.com/Totoland1101/7-solutions-backend-challenge) | Sign-up, login and user records, in a ports-and-adapters layout. A coding challenge | Go, Gin, MongoDB |
-| **GPS Route Planner**<br>[web](https://github.com/Totoland1101/GPS_FRONT_END) · [API](https://github.com/Totoland1101/DTC_GPS_BACK_END) | Search two places, see the driving route, distance and time, and save it for later. A take-home test | Next.js, Google Maps, Express, PostgreSQL |
+| **Car Management**<br>[web](https://github.com/Totoland1101/car-management-web) · [API](https://github.com/Totoland1101/car-management-api) | Company car records with roles, sign-up approval, photos and Thai plate checks. A take-home test, with 107 integration tests on the API | Next.js, TypeScript, Express, PostgreSQL |
+| [**User Management API**](https://github.com/Totoland1101/user-management-api) | Sign-up, login and user records, in a ports-and-adapters layout. A coding challenge | Go, Gin, MongoDB |
+| **GPS Route Planner**<br>[web](https://github.com/Totoland1101/gps-route-planner-web) · [API](https://github.com/Totoland1101/gps-route-planner-api) | Search two places, see the driving route, distance and time, and save it for later. A take-home test | Next.js, Google Maps, Express, PostgreSQL |
 | [**ครัวใบไม้ Khrua Bai Mai**](https://github.com/Totoland1101/Klaobaimai) | Food ordering app with phone sign-in, QR pickup and an in-app wallet. Built during my internship | Angular, Ionic, Firebase |
 | [**Haunted Hotel**](https://github.com/Totoland1101/Hotel-Reg) | Front-desk booking app. My first Python program, for a university assignment | Python, Tkinter, MySQL |
 | [**Covid Data**](https://github.com/Totoland1101/coviddatatest.github.io) | COVID-19 numbers for any country | JavaScript, REST APIs |
